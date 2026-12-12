@@ -3,6 +3,7 @@
 Flutter app to explore countries, check live weather and exchange rates, and plan trips with a budget.
 
 Polytech INTL · Licence Informatique 3 (GLSI) · Atelier Flutter · 2026/2027
+
 Student: Moez Gara
 
 ## Screenshots
@@ -11,7 +12,7 @@ Student: Moez Gara
 |---|---|---|---|
 | ![Explore](screenshots/explore.png) | ![Detail](screenshots/detail.png) | ![My Trips](screenshots/my_trips.png) | ![Trip form](screenshots/trip_form.png) |
 
-> Add your own screenshots in a `screenshots/` folder with these names.
+
 
 ## Features
 
